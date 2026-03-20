@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Tower Avionics",
+  "description": "A high-fidelity rocket avionics ground station dashboard for real-time telemetry and flight monitoring.",
+  "requestFramePermissions": ["serial", "geolocation"]
+}
